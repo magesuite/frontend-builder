@@ -21,5 +21,5 @@ module.exports = {
         'no-implicit-dependencies': false,
     },
     jsRules: true,
-    linterOptions: { exclude: ['src/**/vendor', 'src/**/vendors'] },
+    linterOptions: { exclude: ['src/**/vendor/**', 'src/**/vendors/**'] },
 };
