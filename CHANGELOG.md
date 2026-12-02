@@ -9,6 +9,7 @@ All notable changes to this project will be documented in this file. Dates are d
 - Update `imagemin-pngquant` to 10. The pngquant used before only shipped an x86_64 binary for macOS. Version 10 installs pngquant with an Apple Silicon build.
 - Replace `gulp-imagemin` with a small builder stream around `imagemin`. `gulp-imagemin` installs mozjpeg and optipng as fallback plugins the builder never uses, and their install scripts fail on Apple Silicon without Rosetta. The build log keeps the same `Minified N images (saved ...)` summary.
 - Raise the minimum Node.js version to 20.9.0, required by sharp.
+- Fix the Tslint config exclusions for `vendor` and `vendors` folders. `src/**/vendor` matched only the folder path, so Tslint still linted the third-party files inside it, such as Swiper and Raven. The patterns now end with `/**`.
 
 #### [4.0.0](https://gitlab.creativestyle.pl/m2c/magesuite-frontend-builder/compare/3.1.0...4.0.0)
 
